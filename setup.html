@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ExamEase - Setup</title>
+
+    <link rel="stylesheet" href="css/setup.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Exam<span>Ease</span></h1>
+        <p>Online Examination System</p>
+    </header>
+
+    <main class="setup-container">
+
+        <h2>Start Your Examination</h2>
+
+        <p>
+            Select the number of questions you want to attempt.
+        </p>
+
+        <form action="exam.html" method="GET">
+
+            <label for="questionCount">
+                Number of Questions
+            </label>
+
+            <select id="questionCount" name="questions">
+                <option value="3">3 Questions</option>
+                <option value="5">5 Questions</option>
+                <option value="10">10 Questions</option>
+            </select>
+
+            <button type="submit">
+                Start Examination
+            </button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ExamEase. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
