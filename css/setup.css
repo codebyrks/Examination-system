@@ -1,3 +1,43 @@
 *{
-    background-color: rgb(192, 192, 206);
+
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 2rem;
+}
+body{
+    background-color: antiquewhite;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.setup-container{
+    
+    display: flex;
+    padding: 2rem;
+    width: 30rem;
+    height: 10rem;
+    background-color: pink;
+    border-radius: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+
+}
+
+.setup-container h2{
+    font-size: 2rem;
 }
